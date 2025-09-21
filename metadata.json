@@ -1,0 +1,5 @@
+{
+  "name": "AI Image Generation Studio",
+  "description": "An advanced AI-powered application that generates and edits images based on a vast library of creative prompts. Users can provide text and image inputs to produce stunning, high-quality visuals with various aspect ratios.",
+  "requestFramePermissions": []
+}
